@@ -1,33 +1,47 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="lv">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Speles laukums</title>
-<style>
-body { font-family: Arial, sans-serif; max-width: 680px; margin: 24px auto; padding: 16px; line-height: 1.6; }
-button, input { font: inherit; padding: 10px; margin: 4px; }
-button { cursor: pointer; }
-img { max-width: 100%; height: auto; }
-[hidden] { display: none !important; }
-.laukums {
-  width: 280px;
-  height: 200px;
-  padding: 10px;
-  border: 3px solid #a02462;
-  background-color: #e7f2fc;
-  box-sizing: border-box;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spēles laukums</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 680px;
+      margin: 24px auto;
+      padding: 16px;
+      line-height: 1.6;
+      background: #f8fafc;
+      color: #17212b;
+    }
+    .laukums {
+      width: 280px;
+      height: 200px;
+      padding: 12px;
+      border: 3px solid #a02462;
+      background-color: #e7f2fc;
+      box-sizing: border-box;
+      margin-bottom: 12px;
+      border-radius: 8px;
+    }
+    button {
+      font: inherit;
+      padding: 10px 16px;
+      margin: 4px;
+      cursor: pointer;
+      background: #a02462;
+      color: white;
+      border: 0;
+      border-radius: 8px;
+    }
+  </style>
 </head>
 <body>
-<h1>Spēles laukums</h1>
-<div class="laukums">
-  <p>Šeit būs spēle.</p>
-</div>
-<button>Sākt</button>
-<button>Noteikumi</button>
+  <h1>Spēles laukums</h1>
+  <div class="laukums">
+    <p>Šeit būs spēle.</p>
+  </div>
+  <button type="button">Sākt</button>
+  <button type="button">Noteikumi</button>
 </body>
 </html>
-
-
